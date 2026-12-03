@@ -11,7 +11,62 @@
   <a href="https://aniruths.vercel.app/assets/resumes/Aniruth_Sundararajan_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-555555?style=for-the-badge" alt="Résumé"></a>
 </p>
 
+<h3 align="center">Toolbox</h3>
+
+<p align="center">
+  <sub><b>LANGUAGES</b></sub><br>
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt="Python" title="Python">&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++" title="C++">
+</p>
+
+<p align="center">
+  <sub><b>ML &amp; LLMS</b></sub><br>
+  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="44" height="44" alt="PyTorch" title="PyTorch">&nbsp;
+  <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="44" height="44" alt="TensorFlow" title="TensorFlow">&nbsp;
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="44" height="44" alt="scikit-learn" title="scikit-learn">&nbsp;
+  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="44" height="44" alt="OpenCV" title="OpenCV">&nbsp;
+  <img src="icons/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy">&nbsp;
+  <img src="icons/pandas.svg" width="44" height="44" alt="pandas" title="pandas">&nbsp;
+  <img src="icons/huggingface.svg" width="44" height="44" alt="Hugging Face" title="Hugging Face">&nbsp;
+  <img src="icons/vllm.svg" width="44" height="44" alt="vLLM" title="vLLM">&nbsp;
+  <img src="icons/ollama.svg" width="44" height="44" alt="Ollama" title="Ollama">&nbsp;
+  <img src="icons/langchain.svg" width="44" height="44" alt="LangChain" title="LangChain">&nbsp;
+  <img src="icons/langgraph.svg" width="44" height="44" alt="LangGraph" title="LangGraph">&nbsp;
+  <img src="icons/googlegemini.svg" width="44" height="44" alt="Gemini" title="Gemini">
+</p>
+
+<p align="center">
+  <sub><b>BACKEND &amp; DATA</b></sub><br>
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" height="44" alt="FastAPI" title="FastAPI">&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" title="Node.js">&nbsp;
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" title="React">&nbsp;
+  <img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="44" height="44" alt="Kafka / Redpanda" title="Kafka / Redpanda">&nbsp;
+  <img src="icons/apachespark.svg" width="44" height="44" alt="Apache Spark" title="Apache Spark">&nbsp;
+  <img src="icons/apacheairflow.svg" width="44" height="44" alt="Apache Airflow" title="Apache Airflow">&nbsp;
+  <img src="icons/duckdb.svg" width="44" height="44" alt="DuckDB" title="DuckDB">&nbsp;
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="44" height="44" alt="SQLite" title="SQLite">
+</p>
+
+<p align="center">
+  <sub><b>CLOUD &amp; OPS</b></sub><br>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" title="Docker">&nbsp;
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="44" height="44" alt="AWS" title="AWS">&nbsp;
+  <img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="44" height="44" alt="Google Cloud" title="Google Cloud">&nbsp;
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="44" height="44" alt="GitHub Actions" title="GitHub Actions">&nbsp;
+  <img src="icons/mlflow.svg" width="44" height="44" alt="MLflow" title="MLflow">&nbsp;
+  <img src="icons/prometheus.svg" width="44" height="44" alt="Prometheus" title="Prometheus">&nbsp;
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" title="Linux">&nbsp;
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" title="Git">
+</p>
+
+<p align="center"><sub>Also: GPTQ / AWQ quantization · FAISS · XGBoost · Slurm</sub></p>
+
 ---
+
+### About me
+
 
 I go after whatever is **too slow, too costly or too fragile**: LLM inference, streaming data pipelines, AI agents and computer vision. My loop is always the same: reproduce it, measure it, fix the cause, and prove it with a number.
 
@@ -32,32 +87,6 @@ I go after whatever is **too slow, too costly or too fragile**: LLM inference, s
 | [**PreReqGraph**](https://github.com/Aniruth1011/PreReqGraph) | Which older papers should you read first to understand a new one? | GNN search over a **169K**-node citation graph, **+15%** relevance |
 
 More detail on each one: **[aniruths.vercel.app](https://aniruths.vercel.app/#work)**
-
-### Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,pytorch,tensorflow,sklearn,opencv&perline=8" alt="Python, TypeScript, JavaScript, C++, PyTorch, TensorFlow, scikit-learn, OpenCV">
-  <br>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,react,kafka,sqlite,docker,aws,gcp,githubactions,linux,git&perline=11" alt="FastAPI, Node.js, React, Kafka, SQLite, Docker, AWS, Google Cloud, GitHub Actions, Linux, Git">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logo=vllm&logoColor=white" alt="vLLM">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark">
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow">
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB">
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-</p>
-
-Also: GPTQ / AWQ quantization, FAISS, Redpanda, XGBoost, Slurm.
 
 ### Publications
 
