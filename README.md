@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://aniruths.vercel.app"><img src="https://img.shields.io/badge/Portfolio-aniruths.vercel.app-c2410c?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/aniruth1011"><img src="https://img.shields.io/badge/LinkedIn-aniruth1011-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:aniruths10@gmail.com"><img src="https://img.shields.io/badge/Email-aniruths10%40gmail.com-17150f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://aniruths.vercel.app/assets/resumes/Aniruth_Sundararajan_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-555555?style=for-the-badge" alt="Résumé"></a>
+  <a href="https://aniruths.vercel.app"><img src="https://img.shields.io/badge/Portfolio-c2410c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/aniruth1011"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQuNiIgeT0iOS40IiB3aWR0aD0iMy4zIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMEE2NkMyIi8%2BPGNpcmNsZSBjeD0iNi4yNSIgY3k9IjUuOSIgcj0iMS45NSIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGZpbGw9IiMwQTY2QzIiIGQ9Ik0xMC40IDkuNGgzLjF2MS40Yy41LS45IDEuNy0xLjcgMy40LTEuNyAzLjIgMCAzLjggMi4xIDMuOCA0Ljh2NS41aC0zLjN2LTQuOWMwLTEuMiAwLTIuNi0xLjYtMi42cy0xLjkgMS4yLTEuOSAyLjV2NWgtMy41eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+  <a href="mailto:aniruths10@gmail.com"><img src="https://img.shields.io/badge/Email-17150f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://aniruths.vercel.app/assets/resumes/Aniruth_Sundararajan_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-555555?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé"></a>
 </p>
 
 <h3 align="center">Toolbox</h3>
